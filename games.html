@@ -21,42 +21,18 @@
     </nav>
 
     <h2 class="page-title">Таблица игр</h2>
-    <table class="table">
-        <tr>
-            <th class="table__header">Название игры</th>
-            <th class="table__header">Год выхода</th>
-            <th class="table__header">Платформа</th>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic the Hedgehog</td>
-            <td class="table__cell">1991</td>
-            <td class="table__cell">Sega Mega Drive</td>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic the Hedgehog 2</td>
-            <td class="table__cell">1992</td>
-            <td class="table__cell">Sega Mega Drive</td>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic CD</td>
-            <td class="table__cell">1993</td>
-            <td class="table__cell">Sega CD</td>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic Adventure</td>
-            <td class="table__cell">1998</td>
-            <td class="table__cell">Dreamcast</td>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic Mania</td>
-            <td class="table__cell">2017</td>
-            <td class="table__cell">PS4, Xbox, PC</td>
-        </tr>
-        <tr>
-            <td class="table__cell">Sonic Frontiers</td>
-            <td class="table__cell">2022</td>
-            <td class="table__cell">PS5, Xbox, PC</td>
-        </tr>
-    </table>
+
+
+    <div id="games-status" class="status-block">Загрузка данных...</div>
+
+    <div id="games-container"></div>
+
+    <p class="update-info" id="update-info">Последнее обновление: —</p>
+
+    <button id="refresh-btn" class="form__btn" style="max-width: 250px; margin: 20px auto;">
+        Обновить вручную
+    </button>
+
+    <script src="scripts/api.js"></script>
 </body>
 </html>
